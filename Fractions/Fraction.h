@@ -1,0 +1,13 @@
+#ifndef FRACTION_H
+#define FRACTION_H
+
+class Fraction {
+public:
+    int numerator;
+    int denominator;
+
+    Fraction();
+    Fraction(int n, int d);
+};
+
+#endif
